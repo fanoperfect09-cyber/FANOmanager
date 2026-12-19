@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "title": "Funnel Manager : le gérant IA de ta boutique de produits digitaux",
+    "description": "Connecte ta boutique ou crée-en une, génère tes ebooks avec l'IA et laisse ton gérant IA t'aider à vendre plus."
+  },
+  "common": {
+    "appName": "Funnel Manager",
+    "login": "Se connecter",
+    "signup": "Créer un compte",
+    "logout": "Se déconnecter",
+    "menu": "Menu",
+    "closeMenu": "Fermer le menu",
+    "soon": "Bientôt disponible",
+    "next": "Suivant",
+    "prev": "Précédent",
+    "finish": "Terminer",
+    "language": "Langue"
+  },
+  "nav": {
+    "home": "Accueil",
+    "guide": "Guide",
+    "pricing": "Abonnements",
+    "dashboard": "Mon espace"
+  },
+  "footer": {
+    "rights": "Tous droits réservés.",
+    "terms": "Conditions d'utilisation",
+    "privacy": "Confidentialité",
+    "refund": "Remboursement"
+  },
+  "home": {
+    "badge": "Version de démarrage",
+    "title": "Bienvenue sur Funnel Manager",
+    "subtitle": "Un gérant IA pour ta boutique de produits digitaux. Il prépare, tu valides, et ta boutique grandit.",
+    "ctaPrimary": "Créer mon compte",
+    "ctaSecondary": "Découvrir le guide",
+    "welcomeTitle": "Un message pour toi",
+    "welcomeText": "Que tu vendes déjà sur une plateforme ou que tu commences à zéro, ce site t'aide à créer, publier et suivre tes produits digitaux. Rien n'est jamais publié sans ton accord.",
+    "modesTitle": "Deux façons de vendre",
+    "modeA": {
+      "tag": "Mode A",
+      "title": "Je connecte ma boutique",
+      "text": "Tu relies ta boutique existante avec l'API officielle. Pas de mot de passe demandé, jamais.",
+      "points": ["Chariow : lecture, et un kit de publication prêt à copier", "Gumroad : le gérant IA prépare, tu valides, le site publie", "Shopify : bientôt"]
+    },
+    "modeB": {
+      "tag": "Mode B",
+      "title": "Je crée ma boutique ici",
+      "text": "Ta boutique vit sur Funnel Manager. Paiement, livraison du fichier et reversement sont gérés pour toi.",
+      "points": ["Une adresse à ton nom", "Livraison automatique après l'achat", "Ebooks PDF et ebooks de liens"]
+    },
+    "featuresTitle": "Ce que tu peux faire",
+    "features": [
+      { "icon": "book", "title": "Générer des ebooks", "text": "Décris ton idée. Tu reçois le plan, le texte, les illustrations, la couverture et le PDF, dans la langue de ton choix." },
+      { "icon": "bot", "title": "Parler à ton gérant IA", "text": "« Mets ce produit en vente. » Il rédige la description, propose un prix et t'explique pourquoi." },
+      { "icon": "chart", "title": "Suivre tes ventes", "text": "Rapports par e-mail et WhatsApp, et un tableau de bord clair, même sur un petit écran." },
+      { "icon": "trophy", "title": "Progresser avec des trophées", "text": "Plus ta boutique est soignée, plus tu montes en grade. Tu reçois des conseils concrets." }
+    ],
+    "trustTitle": "Tu gardes la main",
+    "trustPoints": ["Rien n'est publié sans ta validation", "Aucun mot de passe de plateforme demandé", "Pensé pour le téléphone et les connexions lentes"],
+    "finalTitle": "Prêt à commencer ?",
+    "finalText": "Crée ton compte, puis suis le guide pas à pas."
+  },
+  "guide": {
+    "title": "Le guide de Funnel Manager",
+    "intro": "Sept étapes pour comprendre tout le site. Prends ton temps.",
+    "stepLabel": "Étape {n} sur {total}",
+    "openPage": "Ouvrir cette page",
+    "steps": [
+      {
+        "title": "Bienvenue",
+        "text": "Funnel Manager t'aide à gérer ta boutique de produits digitaux avec l'aide d'une IA. Elle propose, tu décides.",
+        "tips": ["Tu peux changer la langue à tout moment (FR / EN)", "Tout fonctionne sur téléphone"]
+      },
+      {
+        "title": "Choisir ton mode",
+        "text": "Mode A : tu as déjà une boutique (Chariow, Gumroad, Shopify). Mode B : tu crées ta boutique sur Funnel Manager. Tu peux utiliser les deux.",
+        "tips": ["Mode A : connexion par clé API ou autorisation officielle", "Mode B : adresse du type funnelmanager.com/ta-boutique"]
+      },
+      {
+        "title": "Connecter une boutique (mode A)",
+        "text": "Tu donnes une clé API ou tu autorises la connexion. Le site ne te demande jamais ton mot de passe. Avec Chariow, le site lit tes produits et tes ventes, et te prépare un kit à copier pour publier.",
+        "tips": ["Donne seulement les droits nécessaires à ta clé", "Tu peux déconnecter ta boutique quand tu veux"]
+      },
+      {
+        "title": "Créer un ebook",
+        "text": "Décris ton ebook. Le site écrit le plan, le texte, les illustrations et la couverture, puis fabrique le PDF. Tu vois d'abord la couverture et la première page. Pour télécharger l'ebook complet, il faut un abonnement.",
+        "tips": ["Ebook texte avec illustrations, ou ebook de liens vers tes vidéos", "Dans la langue de ton choix"]
+      },
+      {
+        "title": "Parler au gérant IA",
+        "text": "Écris-lui comme à un assistant : « Mets cet ebook en vente. » Il prépare la description et propose un prix en expliquant son choix. Tu valides avant toute publication.",
+        "tips": ["Un historique garde chaque proposition", "Chaque abonnement a un nombre d'ordres par mois"]
+      },
+      {
+        "title": "Suivre tes résultats",
+        "text": "Le tableau de bord montre tes ventes. Tu reçois des rapports chaque semaine et chaque mois par e-mail. Avec les abonnements supérieurs, des rapports chaque jour (WhatsApp compris) et même à l'heure.",
+        "tips": ["Les rapports WhatsApp arrivent sur ton propre numéro", "Tu peux arrêter un rapport quand tu veux"]
+      },
+      {
+        "title": "Gagner des trophées",
+        "text": "Une couverture, une bonne description, un prix réfléchi : chaque soin rapporte des points. Tu montes en grade et tu reçois des conseils pour t'améliorer. Tu choisis si ta boutique apparaît dans le classement public.",
+        "tips": ["Le classement montre un score de soin, jamais ton chiffre d'affaires", "Tu apparais dans le classement seulement si tu l'acceptes"]
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Choisis ton abonnement",
+    "subtitle": "Les prix sont adaptés à chaque marché. Un ebook se télécharge avec un abonnement actif.",
+    "currencyLabel": "Devise",
+    "perMonth": "par mois",
+    "popular": "Le plus choisi",
+    "choose": "Choisir cette offre",
+    "note": "Les paiements ouvrent bientôt. Pendant cette phase de démarrage, tu peux créer ton compte et découvrir le site.",
+    "notes": "Les chiffres de cette page sont des points de départ et peuvent changer avant l'ouverture des paiements.",
+    "plans": {
+      "essentiel": { "name": "Essentiel", "tagline": "Pour démarrer" },
+      "pro": { "name": "Pro", "tagline": "Pour vendre chaque jour" },
+      "premium": { "name": "Premium", "tagline": "Pour une boutique à plein régime" }
+    },
+    "lines": {
+      "credits": "{n} crédits IA par mois",
+      "shops": "{n} boutique(s) connectée(s)",
+      "products": "{n} produits en mode B",
+      "productsUnlimited": "Produits illimités en mode B (usage raisonnable)",
+      "storage": "{n} Go de stockage",
+      "orders": "{n} ordres au gérant IA par mois",
+      "commission": "{n} % de commission sur les ventes du mode B, frais de paiement inclus",
+      "reportsWeekly": "Rapports chaque semaine et chaque mois (e-mail)",
+      "reportsDaily": "Rapports chaque jour, e-mail et WhatsApp",
+      "reportsHourly": "Rapports à l'heure (tableau de bord et e-mail)",
+      "whatsappDailyAlerts": "WhatsApp : rapport quotidien et alertes de vente"
+    },
+    "creditsHelp": "1 crédit correspond à un petit ebook d'environ 15 pages. Un ebook de 35 pages coûte 2 crédits."
+  },
+  "auth": {
+    "loginTitle": "Content de te revoir",
+    "signupTitle": "Crée ton compte",
+    "name": "Ton prénom",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "passwordHint": "8 caractères minimum",
+    "loginButton": "Me connecter",
+    "signupButton": "Créer mon compte",
+    "loading": "Un instant...",
+    "noAccount": "Pas encore de compte ?",
+    "haveAccount": "Déjà un compte ?",
+    "checkEmail": "Presque fini ! Nous t'avons envoyé un e-mail. Clique sur le lien qu'il contient pour confirmer ton adresse, puis reviens te connecter.",
+    "errorGeneric": "Quelque chose n'a pas marché. Réessaie dans un instant.",
+    "errorCredentials": "E-mail ou mot de passe incorrect.",
+    "errorExists": "Un compte existe déjà avec cet e-mail. Essaie de te connecter.",
+    "errorWeak": "Le mot de passe doit contenir au moins 8 caractères.",
+    "notConfigured": "La connexion n'est pas encore activée sur ce site. Le propriétaire doit d'abord relier la base de données (voir le fichier .env.local)."
+  },
+  "dashboard": {
+    "title": "Mon espace",
+    "hello": "Bonjour",
+    "intro": "Voici ce qui t'attend. Chaque partie s'ouvrira au fil des étapes de construction du site.",
+    "loading": "Chargement...",
+    "cards": [
+      { "title": "Mes boutiques", "text": "Connecte une boutique ou crée la tienne." },
+      { "title": "Générateur d'ebooks", "text": "Crée un ebook avec couverture et illustrations." },
+      { "title": "Gérant IA", "text": "Donne tes ordres en langage naturel." },
+      { "title": "Statistiques", "text": "Ventes, rapports et trophées." }
+    ],
+    "guideButton": "Revoir le guide"
+  },
+  "legal": {
+    "terms": "Conditions d'utilisation",
+    "privacy": "Politique de confidentialité",
+    "refund": "Politique de remboursement",
+    "placeholder": "Cette page sera complétée avant l'ouverture publique du site.",
+    "back": "Retour à l'accueil"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "text": "Cette page n'existe pas ou a été déplacée."
+  }
+}

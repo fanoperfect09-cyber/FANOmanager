@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "title": "Funnel Manager: the AI manager for your digital product store",
+    "description": "Connect your store or build one, generate ebooks with AI and let your AI manager help you sell more."
+  },
+  "common": {
+    "appName": "Funnel Manager",
+    "login": "Log in",
+    "signup": "Create an account",
+    "logout": "Log out",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "soon": "Coming soon",
+    "next": "Next",
+    "prev": "Previous",
+    "finish": "Finish",
+    "language": "Language"
+  },
+  "nav": {
+    "home": "Home",
+    "guide": "Guide",
+    "pricing": "Plans",
+    "dashboard": "My space"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "terms": "Terms of use",
+    "privacy": "Privacy",
+    "refund": "Refunds"
+  },
+  "home": {
+    "badge": "Early version",
+    "title": "Welcome to Funnel Manager",
+    "subtitle": "An AI manager for your digital product store. It prepares, you approve, and your store grows.",
+    "ctaPrimary": "Create my account",
+    "ctaSecondary": "Explore the guide",
+    "welcomeTitle": "A message for you",
+    "welcomeText": "Whether you already sell on a platform or are starting from zero, this site helps you create, publish and track your digital products. Nothing is ever published without your approval.",
+    "modesTitle": "Two ways to sell",
+    "modeA": {
+      "tag": "Mode A",
+      "title": "I connect my store",
+      "text": "You link your existing store through its official API. We never ask for a password.",
+      "points": ["Chariow: read access, plus a ready-to-copy publishing kit", "Gumroad: the AI manager prepares, you approve, the site publishes", "Shopify: coming soon"]
+    },
+    "modeB": {
+      "tag": "Mode B",
+      "title": "I build my store here",
+      "text": "Your store lives on Funnel Manager. Payment, file delivery and payouts are handled for you.",
+      "points": ["An address with your name", "Automatic delivery after purchase", "PDF ebooks and link ebooks"]
+    },
+    "featuresTitle": "What you can do",
+    "features": [
+      { "icon": "book", "title": "Generate ebooks", "text": "Describe your idea. You get the outline, the text, illustrations, a cover and the PDF, in the language you choose." },
+      { "icon": "bot", "title": "Talk to your AI manager", "text": "\"Put this product on sale.\" It writes the description, suggests a price and explains why." },
+      { "icon": "chart", "title": "Track your sales", "text": "Reports by email and WhatsApp, and a clear dashboard, even on a small screen." },
+      { "icon": "trophy", "title": "Grow with trophies", "text": "The better you look after your store, the higher your grade. You get practical advice." }
+    ],
+    "trustTitle": "You stay in control",
+    "trustPoints": ["Nothing is published without your approval", "We never ask for a platform password", "Built for phones and slow connections"],
+    "finalTitle": "Ready to start?",
+    "finalText": "Create your account, then follow the guide step by step."
+  },
+  "guide": {
+    "title": "The Funnel Manager guide",
+    "intro": "Seven steps to understand the whole site. Take your time.",
+    "stepLabel": "Step {n} of {total}",
+    "openPage": "Open this page",
+    "steps": [
+      {
+        "title": "Welcome",
+        "text": "Funnel Manager helps you manage your digital product store with the help of an AI. It suggests, you decide.",
+        "tips": ["You can change the language at any time (FR / EN)", "Everything works on a phone"]
+      },
+      {
+        "title": "Choose your mode",
+        "text": "Mode A: you already have a store (Chariow, Gumroad, Shopify). Mode B: you build your store on Funnel Manager. You can use both.",
+        "tips": ["Mode A: connect with an API key or official authorization", "Mode B: an address like funnelmanager.com/your-store"]
+      },
+      {
+        "title": "Connect a store (mode A)",
+        "text": "You give an API key or authorize the connection. The site never asks for your password. With Chariow, the site reads your products and sales, and prepares a kit you can copy to publish.",
+        "tips": ["Give your key only the rights it needs", "You can disconnect your store whenever you want"]
+      },
+      {
+        "title": "Create an ebook",
+        "text": "Describe your ebook. The site writes the outline, the text, the illustrations and the cover, then builds the PDF. You first see the cover and the first page. To download the full ebook, you need a plan.",
+        "tips": ["A text ebook with illustrations, or a link ebook pointing to your videos", "In the language you choose"]
+      },
+      {
+        "title": "Talk to the AI manager",
+        "text": "Write to it like an assistant: \"Put this ebook on sale.\" It prepares the description and suggests a price, explaining its choice. You approve before anything is published.",
+        "tips": ["A history keeps every proposal", "Each plan includes a number of orders per month"]
+      },
+      {
+        "title": "Follow your results",
+        "text": "The dashboard shows your sales. You get reports every week and every month by email. Higher plans add daily reports (including WhatsApp) and even hourly ones.",
+        "tips": ["WhatsApp reports go to your own number", "You can stop any report whenever you want"]
+      },
+      {
+        "title": "Earn trophies",
+        "text": "A cover, a good description, a thoughtful price: each bit of care earns points. You move up in grade and get tips to improve. You choose whether your store appears in the public ranking.",
+        "tips": ["The ranking shows a care score, never your revenue", "You appear in the ranking only if you agree"]
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Choose your plan",
+    "subtitle": "Prices are adapted to each market. An ebook can be downloaded with an active plan.",
+    "currencyLabel": "Currency",
+    "perMonth": "per month",
+    "popular": "Most popular",
+    "choose": "Choose this plan",
+    "note": "Payments open soon. During this early phase, you can create your account and explore the site.",
+    "notes": "The figures on this page are starting points and may change before payments open.",
+    "plans": {
+      "essentiel": { "name": "Essential", "tagline": "To get started" },
+      "pro": { "name": "Pro", "tagline": "To sell every day" },
+      "premium": { "name": "Premium", "tagline": "For a store at full speed" }
+    },
+    "lines": {
+      "credits": "{n} AI credits per month",
+      "shops": "{n} connected store(s)",
+      "products": "{n} products in mode B",
+      "productsUnlimited": "Unlimited products in mode B (fair use)",
+      "storage": "{n} GB of storage",
+      "orders": "{n} AI manager orders per month",
+      "commission": "{n}% commission on mode B sales, payment fees included",
+      "reportsWeekly": "Reports every week and every month (email)",
+      "reportsDaily": "Daily reports by email and WhatsApp",
+      "reportsHourly": "Hourly reports (dashboard and email)",
+      "whatsappDailyAlerts": "WhatsApp: daily report and sale alerts"
+    },
+    "creditsHelp": "1 credit is a small ebook of about 15 pages. A 35-page ebook costs 2 credits."
+  },
+  "auth": {
+    "loginTitle": "Good to see you again",
+    "signupTitle": "Create your account",
+    "name": "Your first name",
+    "email": "Email address",
+    "password": "Password",
+    "passwordHint": "At least 8 characters",
+    "loginButton": "Log in",
+    "signupButton": "Create my account",
+    "loading": "One moment...",
+    "noAccount": "No account yet?",
+    "haveAccount": "Already have an account?",
+    "checkEmail": "Almost done! We sent you an email. Click the link inside to confirm your address, then come back and log in.",
+    "errorGeneric": "Something went wrong. Please try again in a moment.",
+    "errorCredentials": "Incorrect email or password.",
+    "errorExists": "An account already exists with this email. Try logging in.",
+    "errorWeak": "The password must have at least 8 characters.",
+    "notConfigured": "Login is not active on this site yet. The owner must first connect the database (see the .env.local file)."
+  },
+  "dashboard": {
+    "title": "My space",
+    "hello": "Hello",
+    "intro": "Here is what's coming. Each part will open as the site is built, step by step.",
+    "loading": "Loading...",
+    "cards": [
+      { "title": "My stores", "text": "Connect a store or create your own." },
+      { "title": "Ebook generator", "text": "Create an ebook with a cover and illustrations." },
+      { "title": "AI manager", "text": "Give your orders in plain language." },
+      { "title": "Statistics", "text": "Sales, reports and trophies." }
+    ],
+    "guideButton": "Review the guide"
+  },
+  "legal": {
+    "terms": "Terms of use",
+    "privacy": "Privacy policy",
+    "refund": "Refund policy",
+    "placeholder": "This page will be completed before the site opens to the public.",
+    "back": "Back to home"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page doesn't exist or has been moved."
+  }
+}
